@@ -1,6 +1,6 @@
 # Malzeme Mühendisliği Laboratuvarı Isıl Deney Simülasyonu (C)
 
-**Ders:** BLM101 Bilgisayar Mühendisliğine Giriş  
+**Ders:** BLM0111 Algoritmalar ve Programlama  
 **Bölüm:** Bursa Teknik Üniversitesi — Bilgisayar Mühendisliği  
 **Hazırlayan:** Mustafa Ertuğrul Aslan — 25360859079
 
